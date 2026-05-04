@@ -1,3 +1,10 @@
 videos/
 credentials.py
 static/
+example.db
+Pipfile
+harcasscade/
+weights/
+Pipfile.lock
+Procfile
+lib/

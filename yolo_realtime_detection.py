@@ -18,7 +18,7 @@ from credentials import sendsms, sendmail
 
 def detect_human():
     
-    rtsp_link="rtsp://admin:admin@123@192.168.1.108:554"
+    rtsp_link="rtsp://admin:admin@123@192.108.1.8:554"
     cap = cv2.VideoCapture(rtsp_link)
 
     net = cv2.dnn.readNet("weights/yolov3-tiny.weights", "cfg/yolov3-tiny.cfg")
